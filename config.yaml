@@ -1,0 +1,20 @@
+http:
+  address: 0.0.0.0:8080
+  public_base: "https://my-ess-proxy-production.up.railway.app/"
+
+database:
+  uri: "postgresql://postgres:bfdyTYgtFgjWjSlZMLHZMKPMXpxGpcEe@postgres.railway.internal:5432/mas_db"
+
+matrix:
+  homeserver: "my-ess-proxy-production.up.railway.app"
+  secret: "F7xQm9A2ZL5P8KcR4WvD6N1B0JHMYtUsEwGdSa3VnXkT"
+
+secrets:
+  encryption: "c7e42fb8baba8f228b2e169fdf4c8216dffd5d33ad18bafd8b928c09ca46c718"
+  cookie: "a9F3xL7QmP2KZ8R4WvD6N1cB0JH5YtUsEwM123456789"
+  # This is the OIDC key that MAS was missing
+  oidc_key:
+    content: |
+      -----BEGIN PRIVATE KEY-----
+      MC4CAQAwBQYDK2VwBCIEIBy7mK8v1R4b2YyP6fmUj6PmX9Y9mX9Y9mX9Y9mX9Y9m
+      -----END PRIVATE KEY-----
